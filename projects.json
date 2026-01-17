@@ -1,0 +1,9 @@
+{
+  "projects": [
+    {
+      "title": "Sales Data Pipeline",
+      "description": "End-to-end ETL pipeline using Python, SQL and dbt.",
+      "image": "images/sales.png"
+    }
+  ]
+}
